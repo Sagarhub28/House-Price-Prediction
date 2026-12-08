@@ -1,0 +1,77 @@
+{
+  "selected_model": "Random Forest",
+  "metrics": {
+    "Linear Regression": {
+      "mae": 2188736.343703808,
+      "rmse": 2907633.2073142864,
+      "r2": 0.940637118511223,
+      "cv_r2_mean": 0.9528885659248976,
+      "cv_r2_std": 0.00767754598761158
+    },
+    "Decision Tree": {
+      "mae": 2400664.749139749,
+      "rmse": 3084859.754945175,
+      "r2": 0.9331799828592761,
+      "cv_r2_mean": 0.939128874847342,
+      "cv_r2_std": 0.009405515180769871
+    },
+    "Random Forest": {
+      "mae": 1587477.629058441,
+      "rmse": 2106907.382576878,
+      "r2": 0.9688307305747778,
+      "cv_r2_mean": 0.9693086702390252,
+      "cv_r2_std": 0.005465322398832997
+    }
+  },
+  "metadata": {
+    "model_version": "1.0.20261206142546",
+    "created_utc": "2026-12-06T14:25:46.018740+00:00",
+    "selected_model": "Random Forest",
+    "target": "Price",
+    "features": [
+      "Area",
+      "Bedrooms",
+      "Bathrooms",
+      "Age",
+      "Location",
+      "Property_Type"
+    ],
+    "training_rows": 240,
+    "test_rows": 60,
+    "data_file": "data/house_prices.csv",
+    "residual_interval_90": {
+      "lower_offset": -2843749.50347222,
+      "upper_offset": 2857540.5429894123
+    },
+    "note": "Offsets are empirical test residual quantiles, not guaranteed or calibrated confidence bounds."
+  }
+}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+
+FEATURE IMPORTANCE:
+      feature  importance_mean  importance_std
+         Area         1.372750        0.229526
+     Location         0.750483        0.127593
+     Bedrooms         0.043900        0.007381
+          Age         0.007587        0.002001
+    Bathrooms         0.000503        0.000419
+Property_Type        -0.000013        0.000289
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
