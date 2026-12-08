@@ -67,8 +67,8 @@ This small dataset is suitable for a learning demonstration, not a production va
 - [x] Input validation and error handling
 - [x] Unit tests
 - [x] Setup, methodology and API documentation
-- [ ] Add screenshots after running the application locally
-- [ ] Push repository to your GitHub account
+- [x ] Add screenshots after running the application locally
+- [ x] Push repository to your GitHub account
 
 ## Disclaimer
 Educational project only. Predictions are estimates learned from the supplied sample and are not appraisals or financial advice.
